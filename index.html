@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Source+Sans+3:ital,wght@0,200..900;1,200..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <title>LinkedIn Clone</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: "Arial";
+      }
+      .main {
+        height: 100dvh;
+        width: 100dvw;
+        background-size: cover;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+      .top {
+        height: 8%;
+        width: 75%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        position: fixed;
+        top: 0;
+        left: 13%;
+        background-color: #ffffff;
+        background-size: cover;
+      }
+      .top1 {
+        height: 80%;
+        width: 25%;
+        margin: 5px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: white;
+        background-size: cover;
+      }
+      .logo {
+        height: 100%;
+      }
+      .top12 {
+        width: 85%;
+        height: 80%;
+        border: 2px solid #bbbbbb;
+        color: #404040;
+        border-radius: 25px;
+        padding: 0px 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .searchbar {
+        width: 90%;
+        height: 90%;
+        padding: 5px;
+        font-size: 17px;
+        border: none;
+        outline: none;
+      }
+      .top2 {
+        width: 70%;
+        display: flex;
+        justify-content: end;
+      }
+      .top21 {
+        width: 70%;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        border: 1px solid #66666638;
+        border-width: 0 1px 0 0;
+      }
+      .icons {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        border: 2px solid #191919;
+        border-width: 0 0 3px 0;
+
+        align-items: center;
+        background-color: white;
+        color: #191919;
+      }
+      .icons p {
+        margin: 5px;
+        font-size: 13px;
+      }
+      .icons i {
+        font-size: 20px;
+        padding: 4px 4px 0px 4px;
+      }
+      .iconss {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+
+        align-items: center;
+        background-color: white;
+        color: #666666;
+      }
+      .iconss p {
+        margin: 5px;
+        font-size: 13px;
+      }
+      .iconss i {
+        font-size: 20px;
+        padding: 4px 4px 0px 4px;
+      }
+      .profile {
+        height: 30px;
+        width: 30px;
+        background-color: black;
+        border-radius: 50%;
+      }
+      .dpp {
+        width: 100%;
+        border-radius: 50%;
+      }
+      .icons1 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .icons1 i {
+        margin: -15px 0px -2px -10px;
+        font-size: 15px;
+        color: #666666;
+      }
+      .iconss:hover {
+        color: #191919;
+      }
+      .icons1:hover {
+        color: #191919;
+      }
+      .icons1 i:hover {
+        color: #191919;
+      }
+      .top22 {
+        width: 40%;
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+      }
+      .bottom {
+        height: 92%;
+        width: 100%;
+        border: 1px solid #e9e9e9;
+        border-width: 1px 0 0 0;
+        display: flex;
+        justify-content: center;
+        position: fixed;
+        bottom: 0;
+        background-color: #f4f2ee;
+        background-size: cover;
+        overflow: scroll;
+        scrollbar-width: none;
+      }
+      .bot {
+        height: 100%;
+        width: 75%;
+        display: flex;
+        justify-content: space-evenly;
+        margin: 20px;
+      }
+      .botl {
+        width: 230px;
+        border-radius: 10px;
+      }
+      .botl1 {
+        height: 210px;
+        width: 230px;
+        border: 2px solid #e1e0dc;
+        position: fixed;
+        top: 10.7%;
+        background-color: white;
+        background-size: cover;
+        border-radius: 10px;
+      }
+      .botl11 {
+        height: 25%;
+        width: 100%;
+      }
+      .botl12 {
+        margin: -35px 10px;
+      }
+      .bg11 {
+        width: 100%;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+      }
+      .botl111 {
+        height: 80px;
+        width: 80px;
+        margin: 0px 5px;
+        background-color: white;
+        border-radius: 50%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .botl1121 {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        margin: 0px;
+      }
+      .botl112 p {
+        margin: 7px;
+        font-size: 12px;
+      }
+      .botl1121 h3 {
+        margin: 5px;
+      }
+      .verify {
+        height: 25px;
+      }
+      .dppp {
+        height: 95%;
+        border-radius: 50%;
+        border: 3px solid white;
+      }
+      .gtext {
+        color: #878787;
+      }
+      .btext {
+        color: #323232;
+      }
+      .bluetext {
+        color: #3984ce;
+      }
+      .botl2 {
+        height: 90px;
+        width: 230px;
+        border: 2px solid #e1e0dc;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: fixed;
+        top: 41.5%;
+        border-radius: 10px;
+        background-color: white;
+        background-size: cover;
+      }
+      .botl21 {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-size: 13px;
+        margin: -5px 12px;
+      }
+      .botl3 {
+        height: 80px;
+        width: 230px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        border: 2px solid #e1e0dc;
+        position: fixed;
+        top: 56%;
+        border-radius: 10px;
+        background-color: white;
+        background-size: cover;
+      }
+      .botl3 p {
+        margin: 10px;
+        font-size: 13px;
+      }
+      .botl31 {
+        display: flex;
+        justify-content: start;
+        margin: 0px 12px;
+        font-size: 14px;
+      }
+      .botl4 {
+        height: 150px;
+        width: 230px;
+        border: 2px solid #e1e0dc;
+        position: fixed;
+        font-size: 14px;
+        top: 69.5%;
+        border-radius: 10px;
+        background-color: white;
+        background-size: cover;
+      }
+      .botm {
+        width: 550px;
+        border-radius: 10px;
+      }
+      .botm1 {
+        height: 110px;
+        width: 100%;
+        border: 2px solid #e1e0dc;
+        background-color: white;
+        background-size: cover;
+        border-radius: 10px;
+      }
+      .botm111 {
+        height: 45px;
+        width: 45px;
+        background-color: #191919;
+        border-radius: 50%;
+      }
+      .botm11 {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+        padding: 10px 10px 0px 10px;
+      }
+      .botm1111 {
+        height: 100%;
+        border-radius: 50%;
+      }
+      .botm112 {
+        width: 85%;
+        padding: 10px;
+        font-size: 15px;
+        color: #444444;
+        outline: none;
+        border: 2px solid #b7b7b7;
+        border-radius: 25px;
+      }
+      .botm12222 {
+        display: flex;
+        justify-content: space-evenly;
+        align-items: center;
+      }
+      .botm12 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .botm121 {
+        height: 20px;
+        margin: 10px;
+        color: #444444;
+      }
+      .botm1211 {
+        height: 100%;
+      }
+      .botm2 {
+        height: 35px;
+        width: 100%;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        background-size: cover;
+      }
+      .botm21 {
+        width: 85%;
+      }
+      .botm21 hr {
+        margin: 5px;
+      }
+      .botm22 {
+        width: 22%;
+        margin: 0px -15px;
+        font-size: 12px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .botm22 i {
+        margin: 0px 0px 8px 3px;
+        color: #181817;
+      }
+      .botm22 p {
+        margin: 0px;
+      }
+      .botm3 {
+        width: 100%;
+        display: flex;
+        border-radius: 10px;
+        border: 2px solid #e1e0dc;
+        flex-direction: column;
+        border-radius: 10px;
+        background-color: white;
+      }
+      .botm31 {
+        width: 100%;
+        border-top-left-radius: 10px;
+        border-top-right-radius: 10px;
+      }
+      .botm311 {
+        display: flex;
+        justify-content: space-between;
+      }
+      .botm3111 {
+        display: flex;
+      }
+      .botm31111 {
+        height: 55px;
+        width: 55px;
+        margin: 10px;
+        border-radius: 50%;
+        background-color: white;
+        background-size: cover;
+      }
+      .dpsssss {
+        height: 100%;
+        border-radius: 50%;
+      }
+      .botm31112 {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+        margin: 5px;
+      }
+      .botm31112 p {
+        font-size: 13px;
+        margin: 0px;
+      }
+      .botm311121 {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 5px;
+      }
+      .botm311121 i {
+        font-size: 5px;
+      }
+      .botm311121 h3 {
+        font-size: 15px;
+        margin: 0px;
+      }
+      .botm311121 p {
+        margin: 0px;
+        font-size: 10px;
+      }
+      .botm311122 {
+        font-size: 10px;
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 5px;
+      }
+      .botm311122 p {
+        margin: 0px;
+      }
+      .botm3111221 {
+        font-size: 5px;
+      }
+      .botm3112 {
+        margin: 10px;
+        color: #666666;
+      }
+      .botm312 {
+        margin: 10px 15px;
+      }
+      .botm312 p {
+        margin: 0px;
+        font-size: 15px;
+      }
+      .botm32 {
+        width: 100%;
+      }
+      .postuuu {
+        width: 100%;
+      }
+      .botm3311 {
+        height: 20px;
+        width: 20px;
+        margin: 0px 0px 0px 15px;
+        background-color: white;
+        background-size: cover;
+        border-radius: 50%;
+      }
+      .likesss {
+        height: 100%;
+      }
+      .botm331 {
+        display: flex;
+        gap: 5px;
+        justify-content: start;
+        align-items: center;
+      }
+      .botm332 {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+      }
+      .botm3321 {
+        margin: 10px;
+        display: flex;
+        gap: 5px;
+        justify-content: center;
+        align-items: center;
+      }
+      .botm33 p {
+        margin: 0px;
+      }
+      .botm33 hr {
+        margin: 5px 15px;
+        color: #666666;
+        opacity: 0.5;
+      }
+      .posttext {
+        font-size: 15px;
+      }
+      .botm3main {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .botr {
+        width: 260px;
+        border-radius: 10px;
+      }
+      .botrr {
+        width: 260px;
+        height: 1000dvh;
+        position: relative;
+        top: 0%;
+        border-radius: 10px;
+      }
+      .botr1 {
+        width: 100%;
+        font-size: 14px;
+        position: relative;
+        background-color: white;
+        color: #232323;
+        margin: 0px 0px 15px 0px;
+        background-size: cover;
+        border-radius: 10px;
+        border: 2px solid #e1e0dc;
+      }
+      .botr11 {
+        display: flex;
+        font-size: 18px;
+        color: #323232;
+        justify-content: space-between;
+        align-items: center;
+        margin: 1px 10px;
+      }
+      .botr11 h3 {
+        margin: 10px 0px 0px 0px;
+      }
+      .botr111 {
+        background-color: #323232;
+        color: white;
+        padding: 5px 10px;
+        border-radius: 5px;
+        font-size: 12px;
+      }
+      .botr1 p {
+        margin: 10px;
+      }
+      .botr1 b {
+        font-size: 15px;
+      }
+      .botr12 {
+        display: flex;
+        color: #323232;
+        justify-content: start;
+        align-items: center;
+      }
+      .botr13 {
+        margin: 0px 10px;
+      }
+      .botr14 {
+        width: 100%;
+        margin: 3px;
+        gap: 5px;
+        display: flex;
+      }
+      .botr141 {
+        width: 20%;
+      }
+      .botr1411 {
+        width: 100%;
+      }
+      .botr142 {
+        font-size: 10px;
+      }
+      .botr142 p {
+        margin: 2px;
+      }
+      .botr1421 {
+        display: flex;
+        justify-content: start;
+        align-items: center;
+      }
+      .botr1422 {
+        margin: -5px 0px;
+      }
+      .botr143 {
+        width: 5%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .botr2 {
+        width: 100%;
+        background-color: white;
+        position: sticky;
+        background-size: cover;
+        border-radius: 10px;
+        border: 2px solid #e1e0dc;
+        top: 3.5%;
+      }
+      .botr21 {
+        width: 100%;
+        border-radius: 10px;
+      }
+      .botr211 {
+        width: 100%;
+        border-radius: 10px;
+      }
+      .botr2111 {
+        width: 100%;
+        border-radius: 10px;
+      }
+      .botr212 {
+        width: 100%;
+        margin: -40px 10px 5px 10px;
+      }
+      .botr2121 {
+        height: 60px;
+        width: 60px;
+      }
+      .botr21211 {
+        height: 95%;
+        border-radius: 10px;
+      }
+      .botr2122 {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 30px;
+        width: 90%;
+        color: #4088cf;
+        border: 2px solid #4088cf;
+        border-radius: 25px;
+      }
+      .botr212222 {
+        font-size: 13px;
+        margin: 5px;
+      }
+      .botr22 {
+        width: 100%;
+      }
+      .botr221 {
+        font-size: 12px;
+        gap: 15px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .botr22 {
+        position: sticky;
+        top: 43.5%;
+      }
+      .botr22 p {
+        margin: 10px;
+      }
+      .botr222 {
+        height: 20px;
+        width: 100%;
+        margin: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+      }
+      .botr222 p {
+        font-size: 12px;
+      }
+      .botr2221 {
+        height: 15px;
+      }
+      .botr22211 {
+        height: 100%;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div class="topu">
+        <div class="top">
+          <div class="top1">
+            <img src="linkedin-logo.png" class="logo" />
+            <div class="top12">
+              <i class="fa-solid fa-magnifying-glass"></i>
+              <form action="https://www.linkedin.com/search/results/all/">
+                <input
+                  type="text"
+                  name="keywords"
+                  placeholder="Search"
+                  class="searchbar"
+                />
+              </form>
+            </div>
+          </div>
+          <div class="top2">
+            <div class="top21">
+              <div class="icons">
+                <i class="fa-solid fa-house-chimney"></i>
+                <p>Home</p>
+              </div>
+              <div class="iconss">
+                <i class="fa-solid fa-user-group"></i>
+                <p>My Network</p>
+              </div>
+              <div class="iconss">
+                <i class="fa-solid fa-briefcase"></i>
+                <p>Jobs</p>
+              </div>
+              <div class="iconss">
+                <i class="fa-solid fa-comment-dots"></i>
+                <p>Messaging</p>
+              </div>
+              <div class="iconss">
+                <i class="fa-solid fa-bell"></i>
+                <p>Notifications</p>
+              </div>
+              <div class="iconss">
+                <div class="profile">
+                  <img src="dp.png" class="dpp" />
+                </div>
+                <div class="icons1">
+                  <p>Me</p>
+                  <i class="fa-solid fa-sort-down"></i>
+                </div>
+              </div>
+            </div>
+            <div class="top22">
+              <div class="iconss">
+                <i class="fa-solid fa-grip"></i>
+                <div class="icons1">
+                  <p>For Business</p>
+                  <i class="fa-solid fa-sort-down"></i>
+                </div>
+              </div>
+              <div class="iconss">
+                <i class="fa-solid fa-table-cells-row-unlock"></i>
+                <p>Try Premium for ₹0</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="bottom">
+        <div class="bot">
+          <div class="botl">
+            <div class="botl1">
+              <div class="botl11">
+                <img src="bg1.png" class="bg11" />
+              </div>
+              <div class="botl12">
+                <div class="botl111">
+                  <img src="dp.png" class="dppp" />
+                </div>
+                <div class="botl112">
+                  <div class="botl1121">
+                    <h3 class="btext">Yuva Teja Punna</h3>
+                    <img src="Verified.png" class="verify" />
+                  </div>
+                  <p class="btext">
+                    Student at Vignan Institute of Technology and Science | K...
+                  </p>
+                  <p class="gtext">Hayathnagar, Telangana</p>
+                </div>
+              </div>
+            </div>
+            <div class="botl2">
+              <div class="botl21">
+                <p class="btext"><b>Profile viewers</b></p>
+                <p class="bluetext"><b>15</b></p>
+              </div>
+              <div class="botl21">
+                <p class="btext"><b>Post impressions</b></p>
+                <p class="bluetext"><b>425</b></p>
+              </div>
+            </div>
+            <div class="botl3">
+              <p class="gtext">Unlock Premium tools & insights</p>
+              <div class="botl31 btext">
+                <i class="fa-solid fa-table-cells-row-unlock"></i>
+                <b>Try Premium for ₹0</b>
+              </div>
+            </div>
+            <div class="botl4">
+              <table cellpadding="8px" class="btext">
+                <tr>
+                  <td><i class="fa-solid fa-bookmark"></i></td>
+                  <td><b>Saved items</b></td>
+                </tr>
+                <tr>
+                  <td>
+                    <i class="fa-solid fa-users"></i>
+                  </td>
+                  <td><b>Groups</b></td>
+                </tr>
+                <tr>
+                  <td>
+                    <i class="fa-solid fa-newspaper"></i>
+                  </td>
+                  <td><b>Newsletters</b></td>
+                </tr>
+                <tr>
+                  <td>
+                    <i class="fa-solid fa-calendar-week"></i>
+                  </td>
+                  <td><b>Events</b></td>
+                </tr>
+              </table>
+            </div>
+          </div>
+          <div class="botm">
+            <div class="botm1">
+              <div class="botm11">
+                <div class="botm111">
+                  <img src="dp.png" class="botm1111" />
+                </div>
+                <input type="text" placeholder="Start a post" class="botm112" />
+              </div>
+              <div class="botm12222">
+                <div class="botm12">
+                  <div class="botm121">
+                    <img src="video.png" class="botm1211" />
+                  </div>
+                  <p>Video</p>
+                </div>
+                <div class="botm12">
+                  <div class="botm121">
+                    <img src="photos.png" class="botm1211" />
+                  </div>
+                  <p>Photo</p>
+                </div>
+                <div class="botm12">
+                  <div class="botm121">
+                    <img src="article.png" class="botm1211" />
+                  </div>
+                  <p>Write article</p>
+                </div>
+              </div>
+            </div>
+            <div class="botm2">
+              <div class="botm21">
+                <hr />
+              </div>
+              <div class="botm22">
+                <p class="gtext">Sort by:</p>
+                <p class="btext"><b>Top</b></p>
+                <i class="fa-solid fa-sort-down btext"></i>
+              </div>
+            </div>
+            <div class="botm3main">
+              <div class="botm3">
+                <div class="botm31">
+                  <div class="botm311">
+                    <div class="botm3111">
+                      <div class="botm31111">
+                        <img src="dp1.png" class="dpsssss" />
+                      </div>
+                      <div class="botm31112">
+                        <div class="botm311121">
+                          <h3>Vijay Chandra Vaddepally</h3>
+                          <i class="fa-solid fa-circle gtext"></i>
+                          <p class="gtext">1st</p>
+                        </div>
+                        <p class="gtext">
+                          Student at Vignan Institute of Technology and Science
+                        </p>
+                        <div class="botm311122 gtext">
+                          <p>3w</p>
+                          <i class="fa-solid fa-circle botm3111221"></i>
+                          <i class="fa-solid fa-earth-americas"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="botm3112">
+                      <i class="fa-solid fa-ellipsis"></i>
+                      <i class="fa-solid fa-xmark"></i>
+                    </div>
+                  </div>
+                  <div class="botm312">
+                    <p class="btext">
+                      Just finished the course “Introduction to Career Skills in
+                      Data Analytics” by Robin Hunt! <br />Check it out:
+                      https://lnkd.in/etUcCtzJ hashtag#techcareerskills
+                      hashtag#dataanalytics.
+                    </p>
+                  </div>
+                </div>
+                <div class="botm32">
+                  <img src="post1.png" class="postuuu" />
+                </div>
+                <div class="botm33">
+                  <div class="botm331">
+                    <div class="botm3311">
+                      <img src="likes.png" class="likesss" />
+                    </div>
+                    <p class="gtext posttext">Gautam Kitchlu and 2.4M others</p>
+                  </div>
+                  <hr />
+                  <div class="botm332 btext">
+                    <div class="botm3321">
+                      <i class="fa-regular fa-thumbs-up"></i>
+                      <p><b>Like</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-regular fa-comment"></i>
+                      <p><b>Comment</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-solid fa-repeat"></i>
+                      <p><b>Repost</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-solid fa-location-arrow"></i>
+                      <p><b>Send</b></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="botm3">
+                <div class="botm31">
+                  <div class="botm311">
+                    <div class="botm3111">
+                      <div class="botm31111">
+                        <img src="dp2.png" class="dpsssss" />
+                      </div>
+                      <div class="botm31112">
+                        <div class="botm311121">
+                          <h3>Salavadi Aravind Ram Chandran</h3>
+                          <i class="fa-solid fa-circle gtext"></i>
+                          <p class="gtext">1st</p>
+                        </div>
+                        <p class="gtext">
+                          Student at Sreenidhi Institute of Technology and
+                          Science
+                        </p>
+                        <div class="botm311122 gtext">
+                          <p>3w</p>
+                          <i class="fa-solid fa-circle botm3111221"></i>
+                          <i class="fa-solid fa-earth-americas"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="botm3112">
+                      <i class="fa-solid fa-ellipsis"></i>
+                      <i class="fa-solid fa-xmark"></i>
+                    </div>
+                  </div>
+                  <div class="botm312">
+                    <p class="btext">
+                      Grateful to Share a Milestone!✨ <br />
+                      I'm excited to have successfully completed the
+                      CyberSecurity Workshop...
+                    </p>
+                  </div>
+                </div>
+                <div class="botm32">
+                  <img src="post2.png" class="postuuu" />
+                </div>
+                <div class="botm33">
+                  <div class="botm331">
+                    <div class="botm3311">
+                      <img src="likes.png" class="likesss" />
+                    </div>
+                    <p class="gtext posttext">Gautam Kitchlu and 2.4M others</p>
+                  </div>
+                  <hr />
+                  <div class="botm332 btext">
+                    <div class="botm3321">
+                      <i class="fa-regular fa-thumbs-up"></i>
+                      <p><b>Like</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-regular fa-comment"></i>
+                      <p><b>Comment</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-solid fa-repeat"></i>
+                      <p><b>Repost</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-solid fa-location-arrow"></i>
+                      <p><b>Send</b></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="botm3">
+                <div class="botm31">
+                  <div class="botm311">
+                    <div class="botm3111">
+                      <div class="botm31111">
+                        <img src="dp.png" class="dpsssss" />
+                      </div>
+                      <div class="botm31112">
+                        <div class="botm311121">
+                          <h3>Yuva Teja Punna</h3>
+                          <i class="fa-solid fa-circle gtext"></i>
+                          <p class="gtext">1st</p>
+                        </div>
+                        <p class="gtext">
+                          Student at Vignan Institute of Technology and Science
+                        </p>
+                        <div class="botm311122 gtext">
+                          <p>3w</p>
+                          <i class="fa-solid fa-circle botm3111221"></i>
+                          <i class="fa-solid fa-earth-americas"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="botm3112">
+                      <i class="fa-solid fa-ellipsis"></i>
+                      <i class="fa-solid fa-xmark"></i>
+                    </div>
+                  </div>
+                  <div class="botm312">
+                    <p class="btext">
+                      🥇 Another feather in the cap! Recognized for my AI
+                      knowledge. hashtag#BadgeUnlocked hashtag#InvictusEngineers
+                      hashtag#FreeAIWorkshop
+                    </p>
+                  </div>
+                </div>
+                <div class="botm32">
+                  <img src="post3.png" class="postuuu" />
+                </div>
+                <div class="botm33">
+                  <div class="botm331">
+                    <div class="botm3311">
+                      <img src="likes.png" class="likesss" />
+                    </div>
+                    <p class="gtext posttext">Gautam Kitchlu and 2.4M others</p>
+                  </div>
+                  <hr />
+                  <div class="botm332 btext">
+                    <div class="botm3321">
+                      <i class="fa-regular fa-thumbs-up"></i>
+                      <p><b>Like</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-regular fa-comment"></i>
+                      <p><b>Comment</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-solid fa-repeat"></i>
+                      <p><b>Repost</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-solid fa-location-arrow"></i>
+                      <p><b>Send</b></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="botm3">
+                <div class="botm31">
+                  <div class="botm311">
+                    <div class="botm3111">
+                      <div class="botm31111">
+                        <img src="dp4.png" class="dpsssss" />
+                      </div>
+                      <div class="botm31112">
+                        <div class="botm311121">
+                          <h3>Bangaru Hari Charan</h3>
+                          <i class="fa-solid fa-circle gtext"></i>
+                          <p class="gtext">1st</p>
+                        </div>
+                        <p class="gtext">
+                          Student at Vignan Institute of Technology and Science
+                        </p>
+                        <div class="botm311122 gtext">
+                          <p>3w</p>
+                          <i class="fa-solid fa-circle botm3111221"></i>
+                          <i class="fa-solid fa-earth-americas"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="botm3112">
+                      <i class="fa-solid fa-ellipsis"></i>
+                      <i class="fa-solid fa-xmark"></i>
+                    </div>
+                  </div>
+                  <div class="botm312">
+                    <p class="btext">
+                      🚀 Proud to Unlock a New Milestone in My AI Journey! I’m
+                      thrilled to share that I’ve officially earned the
+                      Artificial Intelligence Fundamentals certification from
+                      IBM SkillsBuild! 🎓🔍...
+                    </p>
+                  </div>
+                </div>
+                <div class="botm32">
+                  <img src="post4.png" class="postuuu" />
+                </div>
+                <div class="botm33">
+                  <div class="botm331">
+                    <div class="botm3311">
+                      <img src="likes.png" class="likesss" />
+                    </div>
+                    <p class="gtext posttext">Gautam Kitchlu and 2.4M others</p>
+                  </div>
+                  <hr />
+                  <div class="botm332 btext">
+                    <div class="botm3321">
+                      <i class="fa-regular fa-thumbs-up"></i>
+                      <p><b>Like</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-regular fa-comment"></i>
+                      <p><b>Comment</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-solid fa-repeat"></i>
+                      <p><b>Repost</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-solid fa-location-arrow"></i>
+                      <p><b>Send</b></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="botm3">
+                <div class="botm31">
+                  <div class="botm311">
+                    <div class="botm3111">
+                      <div class="botm31111">
+                        <img src="dp5.png" class="dpsssss" />
+                      </div>
+                      <div class="botm31112">
+                        <div class="botm311121">
+                          <h3>Miryala Ajay Kumar</h3>
+                          <i class="fa-solid fa-circle gtext"></i>
+                          <p class="gtext">1st</p>
+                        </div>
+                        <p class="gtext">
+                          Student at Vignan Institute of Technology and Science
+                        </p>
+                        <div class="botm311122 gtext">
+                          <p>3w</p>
+                          <i class="fa-solid fa-circle botm3111221"></i>
+                          <i class="fa-solid fa-earth-americas"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="botm3112">
+                      <i class="fa-solid fa-ellipsis"></i>
+                      <i class="fa-solid fa-xmark"></i>
+                    </div>
+                  </div>
+                  <div class="botm312">
+                    <p class="btext">
+                      I just completed Deloitte Australia's Data Analytics on
+                      @[Forage](urn:li:organization:68514998). In the simulation
+                      I: * Completed a Deloitte job simulation involving data
+                      analysis and forensic technology...
+                    </p>
+                  </div>
+                </div>
+                <div class="botm32">
+                  <img src="post5.png" class="postuuu" />
+                </div>
+                <div class="botm33">
+                  <div class="botm331">
+                    <div class="botm3311">
+                      <img src="likes.png" class="likesss" />
+                    </div>
+                    <p class="gtext posttext">Gautam Kitchlu and 2.4M others</p>
+                  </div>
+                  <hr />
+                  <div class="botm332 btext">
+                    <div class="botm3321">
+                      <i class="fa-regular fa-thumbs-up"></i>
+                      <p><b>Like</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-regular fa-comment"></i>
+                      <p><b>Comment</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-solid fa-repeat"></i>
+                      <p><b>Repost</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-solid fa-location-arrow"></i>
+                      <p><b>Send</b></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="botm3">
+                <div class="botm31">
+                  <div class="botm311">
+                    <div class="botm3111">
+                      <div class="botm31111">
+                        <img src="dp1.png" class="dpsssss" />
+                      </div>
+                      <div class="botm31112">
+                        <div class="botm311121">
+                          <h3>Kajal Aggarwal</h3>
+                          <i class="fa-solid fa-circle gtext"></i>
+                          <p class="gtext">1st</p>
+                        </div>
+                        <p class="gtext">
+                          Student at Vignan Institute of Technology and Science
+                        </p>
+                        <div class="botm311122 gtext">
+                          <p>3w</p>
+                          <i class="fa-solid fa-circle botm3111221"></i>
+                          <i class="fa-solid fa-earth-americas"></i>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="botm3112">
+                      <i class="fa-solid fa-ellipsis"></i>
+                      <i class="fa-solid fa-xmark"></i>
+                    </div>
+                  </div>
+                  <div class="botm312">
+                    <p class="btext">
+                      Grateful to Share a Milestone!✨ <br />
+                      I'm excited to have successfully completed the
+                      CyberSecurity Workshop...
+                    </p>
+                  </div>
+                </div>
+                <div class="botm32">
+                  <img src="post1.png" class="postuuu" />
+                </div>
+                <div class="botm33">
+                  <div class="botm331">
+                    <div class="botm3311">
+                      <img src="likes.png" class="likesss" />
+                    </div>
+                    <p class="gtext posttext">Gautam Kitchlu and 2.4M others</p>
+                  </div>
+                  <hr />
+                  <div class="botm332 btext">
+                    <div class="botm3321">
+                      <i class="fa-regular fa-thumbs-up"></i>
+                      <p><b>Like</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-regular fa-comment"></i>
+                      <p><b>Comment</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-solid fa-repeat"></i>
+                      <p><b>Repost</b></p>
+                    </div>
+                    <div class="botm3321">
+                      <i class="fa-solid fa-location-arrow"></i>
+                      <p><b>Send</b></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="botr">
+            <div class="botrr">
+              <div class="botr1">
+                <div class="botr11">
+                  <h3>LinkedIn News</h3>
+                  <p class="botr111"><i>i</i></p>
+                </div>
+                <p class="gtext"><b>Top stories</b></p>
+                <p><b>E-commerce fuels festive hiring</b></p>
+                <p class="gtext">1h ago - 1,413 readers</p>
+                <p><b>BPOs beat IT services exports</b></p>
+                <p class="gtext">1h ago - 990 readers</p>
+                <p><b>Insurers raise premium values </b></p>
+                <p class="gtext">1h ago - 853 readers</p>
+                <p><b>Young investors make a comeback</b></p>
+                <p class="gtext">1h ago - 592 readers</p>
+                <p><b>Monsoon chaos hits travel</b></p>
+                <p class="gtext">1h ago - 461 readers</p>
+                <div class="botr12">
+                  <p class="gtext"><b>Show more </b></p>
+                  <i class="fa-solid fa-chevron-down"></i>
+                </div>
+                <br />
+                <p class="gtext botr13"><b>Linkedin puzzle spotlight</b></p>
+                <div class="botr14">
+                  <div class="botr141">
+                    <img src="ad.png" class="botr1411" />
+                  </div>
+                  <div class="botr142">
+                    <p class="btext botr1422">
+                      <b>Zip - a quick brain teaser</b>
+                    </p>
+                    <p class="gtext">Solve in 60s or less!</p>
+                    <div class="botr1421">
+                      <i class="fa-solid fa-eye-slash gtext"></i>
+                      <p class="gtext">Score is private to you</p>
+                    </div>
+                  </div>
+                  <div class="botr143">
+                    <i class="fa-solid fa-chevron-right"></i>
+                  </div>
+                </div>
+              </div>
+              <div class="botr2">
+                <div class="botr21">
+                  <div class="botr211">
+                    <img src="bg1.png" class="botr2111" />
+                  </div>
+                  <div class="botr212">
+                    <div class="botr2121">
+                      <img src="img2.png" class="botr21211" />
+                    </div>
+                    <div class="botr212222">
+                      <p class="btext"><b> HOBBYWING UAV Propulsion</b></p>
+                      <p class="gtext">
+                        Want to explore the latest in UAV Propulsion ?
+                      </p>
+                      <p class="gtext">
+                        Follow Hobbywing UAV for cutting-edge updates and
+                        insights
+                      </p>
+                    </div>
+                    <div class="botr2122">
+                      <p><b>Follow</b></p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="botr22">
+                <div class="botr221 gtext">
+                  <p>About</p>
+                  <p>Accessibility</p>
+                  <p>Help Center</p>
+                </div>
+                <div class="botr221 gtext">
+                  <p>Privacy & Terms</p>
+                  <p>Ad Choices</p>
+                </div>
+                <div class="botr221 gtext">
+                  <p>Advertising</p>
+                  <p>Business services</p>
+                </div>
+                <div class="botr221 gtext">
+                  <p>Get the LinkedIn app</p>
+                  <p>More</p>
+                </div>
+                <div class="botr222">
+                  <div class="botr2221">
+                    <img src="logo.png" class="botr22211" />
+                  </div>
+                  <p class="btext">LinkedIn Corporation @ 2025</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
